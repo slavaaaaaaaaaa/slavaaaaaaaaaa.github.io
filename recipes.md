@@ -111,6 +111,7 @@ https://www.allrecipes.com/recipe/13107/miso-soup/
 # Drinks
 
 ## Glühwein (Mulled Wine)
+{: #gluhwein-mulled-wine}
 
 Sort of based off [another recipe](https://www.gimmesomeoven.com/mulled-wine-recipe/).
 
@@ -125,6 +126,7 @@ Sort of based off [another recipe](https://www.gimmesomeoven.com/mulled-wine-rec
 * 3l wine (Costco boxed Cabernet Sauvignon or Pinot Grigio)
 * 1/2 cup Grand Marnier
 * 2 whole oranges
+* 2 star anise
 * 12 whole cloves
 * 3 cinnamon sticks
 * 8 tbsp maple syrup (or agave or honey, but then it's a different amount)
@@ -136,6 +138,7 @@ If you base this off less or more wine, the rest of the ingredients don't scale 
 * 750ml wine (Costco boxed Cabernet Sauvignon or Pinot Grigio)
 * 1/4 cup Grand Marnier
 * 1 whole orange
+* 1 star anise
 * 8 whole cloves
 * 2 cinnamon sticks
 * 2 tbsp maple syrup
